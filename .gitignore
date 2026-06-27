@@ -1,0 +1,15 @@
+# Secrets
+.env
+
+# Spotipy OAuth token cache
+.cache
+.cache-*
+
+# Local backups of your library (may contain personal data)
+backups/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
